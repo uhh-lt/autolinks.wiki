@@ -36,7 +36,7 @@ VISUALIZATION
 * expand/browse the categories; make sure to display every node only once
 * add typed links between nodes
 * add custom nodes
-* everything is editable: nodes, edges, their content, their label
+* everything is editable: nodes, edges, their content, their label, even position.
 * "document lens" - style display of longer text documents
 * information structure:
   - mark span and corresponding node/edge; connect text and viz closely (cf. 
