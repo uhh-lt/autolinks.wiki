@@ -4,7 +4,7 @@
 3. user logout
 
 ***
-The next test assume a fresh User
+The next tests assume a fresh User
 ***
 
 ### Document Handling Tests: 
@@ -75,3 +75,8 @@ The next test assume a fresh User
 4. de-select one service and select one other service
 5. click the same annotation as before
 6. check that one more compound node from the service appeared
+
+### Usablity Tests:
+1. check all buttons are functioning
+2. check visualization is clear
+
