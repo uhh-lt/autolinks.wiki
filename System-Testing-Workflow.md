@@ -1,4 +1,4 @@
-## Test User Management
+### Test User Management
 1. register user
 2. user login
 3. user logout
@@ -7,7 +7,7 @@
 The next test assume a fresh User
 ***
 
-## Document Handling Tests: 
+### Document Handling Tests: 
 1. Upload a document
 2. Delete a document
 3. Upload the same document
@@ -15,7 +15,7 @@ The next test assume a fresh User
 5. Upload the same document (with overwrite enabled) -> should succeed
 6. Upload a similar documents (a document that contains similar terms).
 
-## Visualization Tests:
+### Visualization Tests:
 ### Search:
 1. activate demo service
 2. search bcell
