@@ -78,5 +78,5 @@ The next tests assume a fresh User
 
 ### Usablity Tests:
 1. check all buttons are functioning
-2. check visualization is clear
+2. check visualization is smooth
 
