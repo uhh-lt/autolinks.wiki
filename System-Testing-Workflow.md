@@ -20,6 +20,7 @@ The next test assume a fresh User
 ## Visualization Tests:
 
 ### Search:
+
 1. activate demo service
 2. search bcell
 3. activate findarticle service 
@@ -35,12 +36,14 @@ The next test assume a fresh User
 13. repeat steps 5-12 with compound nodes
 
 ### Test compound nodes
+
 1. create a compound node
 2. merge 2 nodes into a compound node
 3. delete a node from a compound node
 4. delete a compound node
 
 ### Test Annotations (with de-selected services)
+
 1. open document
 2. browse through sentences, are they complete?
 3. select one annotation type
@@ -50,7 +53,8 @@ The next test assume a fresh User
 7. clear visualization
 8. select the same annotation and check if it appears again
 
-### Test Resource Properties
+### Test Resource Properties 
+
 1. Select a document, select WordToken annotation type
 2. In the annotation view, select a function word (e.g. 'a', 'the', ...) which appears in multiple documents
 3. open annotation properties
@@ -67,4 +71,16 @@ The next test assume a fresh User
 12. add metadata entry (e.g. label)
 13. clear visualization, select annotation, check if metadata entry exists
 
+### Test Resource Properties for relations and compound nodes
 
+1. select a service that returns compound nodes and relations
+2. repeat tests from above with relations and compound nodes
+
+### Test Annotations (with selected services)
+
+1. select at least two services
+2. select a document, any annotation type, and any annotation
+3. check that annotation information appears as well as information from services
+4. de-select one service and select one other service
+5. click the same annotation as before
+6. check that one more compound node from the service appeared
