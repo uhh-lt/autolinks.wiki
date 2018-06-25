@@ -46,6 +46,10 @@ The next tests assume a fresh User and a cleared browsercache (private instance)
 6. delete an annotation resource
 7. clear visualization
 8. select the same annotation and check if it appears again
+9. create annotation with existing type
+10. re-open document and check if annotation exists
+11. create annotation with non-existing type
+12. re-open document and check if annotation exists
 
 ### Test Resource Properties 
 1. Select a document, select WordToken annotation type
