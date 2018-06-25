@@ -4,7 +4,7 @@
 3. user logout
 
 ***
-The next tests assume a fresh User
+The next tests assume a fresh User and a cleared browsercache (private instance)
 ***
 
 ### Document Handling Tests: 
